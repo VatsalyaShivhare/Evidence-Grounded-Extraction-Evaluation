@@ -1,0 +1,5 @@
+{
+  "span_precision": 1.0,
+  "span_recall": 0.72,
+  "span_f1": 0.837
+}
